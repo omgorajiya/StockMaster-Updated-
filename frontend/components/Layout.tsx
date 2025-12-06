@@ -90,17 +90,6 @@ export default function Layout({ children }: LayoutProps) {
     { href: '/settings', label: 'Settings', icon: Settings },
   ];
 
-  // Close mobile menu when route changes
-  const handleLinkClick = (e: React.MouseEvent) => {
-    // Prevent any default behavior that might cause refresh
-    e.preventDefault();
-    if (isMobile) {
-      setMobileMenuOpen(false);
-    }
-    // Let Next.js Link handle the navigation
-    return true;
-  };
-
   return (
     <div className="flex h-screen bg-gray-100 text-gray-900 dark:bg-slate-950 dark:text-gray-100 overflow-hidden">
       {/* Mobile Menu Overlay */}
